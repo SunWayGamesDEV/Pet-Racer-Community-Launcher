@@ -1,5 +1,7 @@
 <div align="center">
 
+![Pet Racer Community Launcher](assets/PetRacer_GitHub_Banner_RU_1280x400.png)
+
 # Pet Racer Community Launcher
 
 **Небольшой проект сообщества для классической гоночной игры 2001 года.**
@@ -29,7 +31,24 @@
 
 ## Скриншоты
 
-Скриншоты лаунчера и небольшой баннер проекта добавим после подготовки финальных изображений.
+![Pet Racer Community Launcher - Русский](assets/02_Launcher_Russian.png)
+
+![Настройки экрана](assets/03_Settings_Display.png)
+
+<details>
+<summary><strong>Другие скриншоты</strong></summary>
+
+![Настройки автоматизации](assets/04_Settings_Automation.png)
+
+### Игровой процесс
+
+Игра может запускаться как в классическом формате 4:3, так и в широкоформатном 16:9. Также проверена работа в полноэкранном разрешении 2560×1440 (2K).
+
+![Pet Racer - формат 4:3](assets/05_Gameplay_4x3.png)
+
+![Pet Racer - формат 16:9](assets/06_Gameplay_16x9.png)
+
+</details>
 
 ## Community Fix
 
