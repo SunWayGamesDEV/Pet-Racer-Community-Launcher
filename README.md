@@ -18,7 +18,7 @@ That is how this small community launcher started. The idea is simple: make it e
 
 **[Get the latest release](https://github.com/SunWayGamesDEV/Pet-Racer-Community-Launcher/releases)**
 
-The repository is currently private while the project page, installer and documentation are being checked. Public downloads will be enabled after the first release is ready.
+The first public release will be available here once the launcher and installer are ready.
 
 ## What it helps with
 
