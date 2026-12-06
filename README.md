@@ -22,7 +22,7 @@ The first public release will be available here once the launcher and installer 
 
 ## What it helps with
 
-- Setting up widescreen resolutions and display options.
+- Widescreen display support, including 16:9 and 2K (2560×1440) resolution. Full-screen 2K operation has been tested.
 - Applying compatibility improvements for modern Windows.
 - Managing game profiles and launch options.
 - Installing and configuring the Community Fix components.
