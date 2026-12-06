@@ -1,5 +1,7 @@
 <div align="center">
 
+![Pet Racer Community Launcher](assets/PetRacer_GitHub_Banner_EN_1280x400.png)
+
 # Pet Racer Community Launcher
 
 **A small community project for a classic racing game from 2001.**
@@ -31,7 +33,24 @@ The available options depend on the game version. See the release notes for deta
 
 ## Screenshots
 
-Launcher screenshots and a small project banner will be added here once the final images are prepared.
+![Pet Racer Community Launcher - English](assets/01_Launcher_English.png)
+
+![Display settings](assets/03_Settings_Display.png)
+
+<details>
+<summary><strong>More screenshots</strong></summary>
+
+![Automation settings](assets/04_Settings_Automation.png)
+
+### Gameplay
+
+The game can run in both classic 4:3 and widescreen 16:9 formats. Full-screen 2560×1440 (2K) operation has also been tested.
+
+![Pet Racer gameplay - 4:3](assets/05_Gameplay_4x3.png)
+
+![Pet Racer gameplay - 16:9](assets/06_Gameplay_16x9.png)
+
+</details>
 
 ## Community Fix
 
