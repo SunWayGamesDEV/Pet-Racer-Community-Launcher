@@ -57,7 +57,7 @@ This project uses Community Fix components to support widescreen resolutions. Ma
 - [Pet Racer Widescreen & FOV Fix by AlphaYellow](https://github.com/alphayellow1/AlphaYellowWidescreenFixes)
 - [Ultimate ASI Loader by ThirteenAG](https://github.com/ThirteenAG/Ultimate-ASI-Loader)
 
-The rights to these works belong to the authors of the original projects. Component and license information is collected in [Third-party notices](docs/THIRD_PARTY_NOTICES.md).
+The rights to these works belong to the authors of the original projects. Component and license information is collected in [Third-party notices](assets/THIRD_PARTY_NOTICES.md).
 
 ## Important
 
@@ -79,15 +79,6 @@ The main goal has remained the same: preserve the familiar gameplay while removi
 
 </details>
 
-<details>
-<summary><strong>Technical information and acknowledgements</strong></summary>
-
-Pet Racer is a 32-bit Windows game. Some compatibility components are also designed for 32-bit systems and are distributed under the terms of their original projects.
-
-The authors of third-party components and links to their licenses are listed in [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md).
-
-</details>
-
 ---
 
 <div align="center">
@@ -95,3 +86,38 @@ The authors of third-party components and links to their licenses are listed in 
 For everyone who still remembers Pet Racer.
 
 </div>
+
+<details>
+<summary><strong>Security, components and build information</strong></summary>
+
+### Build
+
+The launcher was developed with assistance from ChatGPT and built using **Microsoft Visual Studio 2022**, **C#**, **WPF** and **.NET 8**.
+
+It is published as a self-contained application that includes the .NET 8 runtime and required framework components. This accounts for the relatively large launcher executable. The installer was created with **Inno Setup**.
+
+### Third-party components
+
+The Community Fix files were downloaded from their original public repositories and included without modification:
+
+- [Ultimate ASI Loader v10.0.5](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/tag/v10.0.5) by ThirteenAG (winmm.dll)
+- [Pet Racer Widescreen & FOV Fix v1.3](https://github.com/alphayellow1/AlphaYellowWidescreenFixes/releases/tag/petracer) by AlphaYellow (PetRacerWidescreenFix.asi and .ini)
+
+The component sources, file list and license information are documented in [THIRD_PARTY_NOTICES.md](assets/THIRD_PARTY_NOTICES.md).
+
+### Security checks
+
+The launcher executable, installer, bundled Community Fix files and supporting scripts were reviewed with the assistance of ChatGPT. The review included file properties, hashes, executable structures, component origins and script contents.
+
+The launcher and installer were also checked separately with VirusTotal. Each report showed **1 detection out of 67 engines**, with the same generic VBA32 detection. The other 66 engines reported no detection.
+
+- [Launcher - VirusTotal](https://www.virustotal.com/gui/file/34aa0d407ab6f1f23f1ebee406baad3369d0939519722bd0cbf9dbd21ef1a02a/detection)
+- [Installer - VirusTotal](https://www.virustotal.com/gui/file/062cf42dae7e26f2049b537e2e8871e98d7a4a518938ea2c47329686e22f768/detection)
+
+VBA32 uses the generic label BScope.Trojan.Win32.Generic. This is an antivirus detection name, not a confirmed identification of a specific Trojan. No other engine reported a detection in these scans.
+
+The launcher and installer are not digitally signed. As this is a free community project, I have chosen not to purchase a commercial code-signing certificate.
+
+These checks are not a professional security audit or a guarantee that the software is completely free of vulnerabilities.
+
+</details>

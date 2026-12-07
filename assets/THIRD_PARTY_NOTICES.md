@@ -1,6 +1,6 @@
 # Third-party components
 
-This project may package the following community-made compatibility components for Pet Racer.
+This project includes the following community-made compatibility components for Pet Racer (2001).
 
 ## Pet Racer Widescreen & FOV Fix
 
@@ -14,17 +14,15 @@ This project may package the following community-made compatibility components f
 
 - Author: ThirteenAG
 - Project: https://github.com/ThirteenAG/Ultimate-ASI-Loader
-- Release used in the supplied bundle: v10.0.5
+- Release used in this project: v10.0.5
 - License: MIT, as identified in the supplied component manifest and upstream repository.
 
 ## Packaged files
 
-The supplied Community Fix bundle contains:
+- winmm.dll
+- PetRacerWidescreenFix.asi
+- PetRacerWidescreenFix.ini
 
-- `winmm.dll`
-- `PetRacerWidescreenFix.asi`
-- `PetRacerWidescreenFix.ini`
-
-The component manifest supplied with the bundle records the original file sizes and SHA-256 hashes. The files are third-party components and are not original launcher code.
+The supplied component manifest records the original file sizes and SHA-256 hashes. These are third-party components, not original launcher code. The files were copied from their upstream releases without modification.
 
 Please refer to the upstream projects for the authoritative source, license text and any later updates. This notice is a project attribution summary, not a replacement for the licenses included by the upstream authors.
