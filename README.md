@@ -20,6 +20,17 @@ That is how this small Community Launcher came to be. The idea is simple: make i
 
 **[CLauncher installer](https://github.com/SunWayGamesDEV/Pet-Racer-Community-Launcher/releases)**
 
+<details>
+<summary><strong>Where to get the original game files</strong></summary>
+
+The launcher does not include or distribute the original Pet Racer game files. You will need to obtain and install the game separately.
+
+For reference, I personally downloaded the English version and Russian versions from [My Abandonware](https://www.myabandonware.com/game/pet-racer-dxr#downloads) while testing the launcher. It worked with the versions I tested. This is an independent third-party website; the link is provided as a personal recommendation, not as an advertisement or official partnership. I cannot guarantee the safety, integrity or continued availability of files hosted there. Download and use them at your own discretion.
+
+If you use a disc image, you may need a disc-image mounting utility such as DAEMON Tools or Alcohol 120%.
+
+</details>
+
 ## What the launcher can do
 
 - Widescreen display support, including 16:9 and 2K (2560×1440). Full-screen 2K operation has been tested.
