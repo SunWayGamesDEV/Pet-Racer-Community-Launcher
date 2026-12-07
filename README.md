@@ -12,24 +12,22 @@
 
 ---
 
-Pet Racer was one of those games I enjoyed as a kid. Years later, I wanted to come back to it and make getting the game running on modern Windows a little easier.
+As a kid, I really enjoyed playing Pet Racer. Many years later, I wanted to return to the game and make it a little easier to run on modern versions of Windows.
 
-That is how this small community launcher started. The idea is simple: make it easier to configure the game, apply useful community fixes and get back to racing without having to dig through settings and files.
+That is how this small Community Launcher came to be. The idea is simple: make it easier to configure the game, install useful community fixes and launch it, so players can get back to racing instead of digging through files and settings.
 
 ## Download
 
-**[Get the latest release](https://github.com/SunWayGamesDEV/Pet-Racer-Community-Launcher/releases)**
+**[CLauncher installer](https://github.com/SunWayGamesDEV/Pet-Racer-Community-Launcher/releases)**
 
-The first public release will be available here once the launcher and installer are ready.
+## What the launcher can do
 
-## What it helps with
+- Widescreen display support, including 16:9 and 2K (2560×1440). Full-screen 2K operation has been tested.
+- Apply compatibility fixes for modern versions of Windows.
+- Manage game profiles and launch options.
+- Install and configure Community Fix components.
 
-- Widescreen display support, including 16:9 and 2K (2560×1440) resolution. Full-screen 2K operation has been tested.
-- Applying compatibility improvements for modern Windows.
-- Managing game profiles and launch options.
-- Installing and configuring the Community Fix components.
-
-The available options depend on the game version. See the release notes for details.
+The available features depend on the game version. Details will be provided in the description of the corresponding release.
 
 ## Screenshots
 
@@ -44,47 +42,49 @@ The available options depend on the game version. See the release notes for deta
 
 ### Gameplay
 
-The game can run in both classic 4:3 and widescreen 16:9 formats. Full-screen 2560×1440 (2K) operation has also been tested.
+The game can run in both the classic 4:3 format and widescreen 16:9. Full-screen operation at 2560×1440 (2K) has also been tested.
 
-![Pet Racer gameplay - 4:3](assets/05_Gameplay_4x3.png)
+![Pet Racer - 4:3 format](assets/05_Gameplay_4x3.png)
 
-![Pet Racer gameplay - 16:9](assets/06_Gameplay_16x9.png)
+![Pet Racer - 16:9 format](assets/06_Gameplay_16x9.png)
 
 </details>
 
 ## Community Fix
 
-This project uses community-made compatibility work. Many thanks to the original authors:
+This project uses Community Fix components to support widescreen resolutions. Many thanks to their authors:
 
-- [AlphaYellow Widescreen & FOV Fixes](https://github.com/alphayellow1/AlphaYellowWidescreenFixes)
+- [Pet Racer Widescreen & FOV Fix by AlphaYellow](https://github.com/alphayellow1/AlphaYellowWidescreenFixes)
 - [Ultimate ASI Loader by ThirteenAG](https://github.com/ThirteenAG/Ultimate-ASI-Loader)
 
-Their work remains theirs and is credited to the original projects. See [Third-party notices](docs/THIRD_PARTY_NOTICES.md) for component and license information.
+The rights to these works belong to the authors of the original projects. Component and license information is collected in [Third-party notices](docs/THIRD_PARTY_NOTICES.md).
 
-## Project notes
+## Important
 
-- This is an unofficial community project. It is not affiliated with or endorsed by Techland.
-- Pet Racer is the property of its respective rights holders.
-- This repository is for the community launcher, its releases and project information. Original game assets are not hosted here.
+- This is an unofficial community project and is not affiliated with Techland.
+- Pet Racer remains the property of its respective rights holders.
+- This repository contains only the launcher, its releases and project information. Original game files are not distributed here.
 - Please read the release notes before installing an update.
 
 <details>
 <summary><strong>A little project history</strong></summary>
 
-The launcher started as a small PowerShell tool to make a few game settings and fixes easier to use.
+The launcher originally started as a small PowerShell fix that made it easier to run the game on modern operating systems and added 16:9 support.
 
-As the project grew, it gained a graphical interface, profile-related options and more compatibility settings. Later, it was rebuilt as a C# Windows application, making it easier to maintain and extend.
+Later, I decided to turn it into a more complete application: I created a graphical interface, added profile management features (in the Russian version) and extra compatibility options. The launcher was eventually ported to C# to make further development and maintenance easier.
 
-The current goal is to keep the original game experience intact while making setup and launching less troublesome on modern systems.
+I also adapted the launcher for different versions of the game, because some versions have a built-in profile creation menu while others have an incomplete one.
+
+The main goal has remained the same: preserve the familiar gameplay while removing unnecessary complications from running an older game on modern systems.
 
 </details>
 
 <details>
-<summary><strong>Technical details and credits</strong></summary>
+<summary><strong>Technical information and acknowledgements</strong></summary>
 
-The game is a 32-bit Windows title. Some compatibility components are also 32-bit and are provided by their respective upstream projects.
+Pet Racer is a 32-bit Windows game. Some compatibility components are also designed for 32-bit systems and are distributed under the terms of their original projects.
 
-Third-party components, their authors and license references are listed in [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md).
+The authors of third-party components and links to their licenses are listed in [THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md).
 
 </details>
 
@@ -92,6 +92,6 @@ Third-party components, their authors and license references are listed in [THIR
 
 <div align="center">
 
-Made for everyone who still remembers Pet Racer.
+For everyone who still remembers Pet Racer.
 
 </div>
