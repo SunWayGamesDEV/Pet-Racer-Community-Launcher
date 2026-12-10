@@ -125,8 +125,7 @@ The launcher and installer are not digitally signed. As this is a free community
 
 These checks are not a professional security audit or a guarantee that the software is completely free of vulnerabilities.
 
-This is my first GitHub project and my first experience creating and maintaining a repository. I have tried to make it accurate, transparent and safe, but there may still be mistakes or inaccuracies. If you have suggestions or spot something that should be corrected, feel free to leave a comment or open an issue.
-
+This is my first GitHub project and my first experience creating and maintaining a repository. I have tried to make it accurate, transparent and safe, but there may still be mistakes or inaccuracies. If you have suggestions, questions or spot something that should be corrected, feel free to join the Discussions or open an Issue.
 </details>
 
 ---
